@@ -61,3 +61,7 @@ Thank you to every author who contributed their time, research, and knowledge to
 ## Follow the Series
 
 - [OWASP PCCOE on Medium](https://medium.com/@owasp_pccoe)
+
+```
+OWASP{th3_p4st_n3v3r_f0rg3ts}
+```
